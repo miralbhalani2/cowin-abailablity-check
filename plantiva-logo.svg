@@ -1,0 +1,65 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGlow" x1="180" y1="80" x2="560" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6E2"/>
+      <stop offset="1" stop-color="#FFE9BF"/>
+    </linearGradient>
+    <linearGradient id="kadhi" x1="298" y1="300" x2="478" y2="356" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD85A"/>
+      <stop offset="1" stop-color="#F7B733"/>
+    </linearGradient>
+    <linearGradient id="bowl" x1="280" y1="330" x2="520" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B95B37"/>
+      <stop offset="1" stop-color="#8E3F24"/>
+    </linearGradient>
+    <linearGradient id="chili" x1="442" y1="190" x2="612" y2="334" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FC95E"/>
+      <stop offset="1" stop-color="#1E9A4F"/>
+    </linearGradient>
+    <filter id="softShadow" x="172" y="72" width="496" height="524" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="14"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.35 0 0 0 0 0.22 0 0 0 0 0.12 0 0 0 0.24 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_plantiva"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_plantiva" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="900" fill="#FFFDF7"/>
+
+  <g filter="url(#softShadow)">
+    <circle cx="420" cy="330" r="220" fill="url(#bgGlow)" stroke="#E7C98C" stroke-width="8"/>
+
+    <!-- Fafda sticks -->
+    <rect x="405" y="194" width="42" height="206" rx="16" transform="rotate(23 405 194)" fill="#F0BF43" stroke="#D49A24" stroke-width="5"/>
+    <rect x="447" y="180" width="42" height="214" rx="16" transform="rotate(24 447 180)" fill="#F5CA57" stroke="#D49A24" stroke-width="5"/>
+    <rect x="489" y="168" width="42" height="214" rx="16" transform="rotate(24 489 168)" fill="#FFD46A" stroke="#D49A24" stroke-width="5"/>
+
+    <!-- Jalebi spiral -->
+    <path d="M260 300C260 256 296 226 342 226C389 226 426 258 426 303C426 346 390 380 346 380C304 380 272 352 272 312C272 278 299 251 334 251C368 251 394 277 394 311C394 342 370 366 339 366C310 366 289 346 289 319C289 296 308 278 332 278C353 278 370 295 370 316C370 335 355 350 336 350C320 350 308 338 308 323" stroke="#F48A1E" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Kadhi in bowl -->
+    <ellipse cx="389" cy="344" rx="113" ry="34" fill="url(#kadhi)" stroke="#D9A332" stroke-width="5"/>
+    <path d="M296 344C312 336 329 342 346 344C364 346 381 338 398 340C417 342 434 350 454 344V361C454 388 428 410 389 410C350 410 324 388 324 361V344H296Z" fill="#FFD463" opacity="0.72"/>
+
+    <!-- Bowl -->
+    <path d="M265 344C265 431 318 500 389 500C460 500 513 431 513 344H265Z" fill="url(#bowl)" stroke="#7A351E" stroke-width="7"/>
+    <path d="M269 344C281 350 295 352 309 350C326 348 340 342 356 342C372 342 384 350 400 350C420 350 431 340 451 340C472 340 489 352 513 344" stroke="#FFE199" stroke-width="6" opacity="0.74"/>
+
+    <!-- Mirch -->
+    <path d="M497 225C552 216 590 245 585 289C581 328 542 357 494 360C458 362 431 341 433 311C435 276 464 245 497 225Z" fill="url(#chili)" stroke="#147C3E" stroke-width="6"/>
+    <path d="M507 226C518 210 538 201 555 200" stroke="#147C3E" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="455" cy="309" r="9" fill="#FDE68A"/>
+  </g>
+
+  <g transform="translate(610 250)">
+    <text x="0" y="120" font-family="Poppins, Avenir, Arial, sans-serif" font-size="124" font-weight="800" fill="#2F7D43">Plant</text>
+    <text x="305" y="120" font-family="Poppins, Avenir, Arial, sans-serif" font-size="124" font-weight="800" fill="#E8871A">iva</text>
+    <text x="0" y="195" font-family="Poppins, Avenir, Arial, sans-serif" font-size="42" font-weight="600" fill="#70513A" letter-spacing="1.5">
+      FAFDA " JALEBI " KADHI " MIRCH
+    </text>
+    <path d="M334 28C356 20 376 36 374 56C372 80 349 95 328 102C343 84 351 66 334 28Z" fill="#47A75D"/>
+  </g>
+</svg>
